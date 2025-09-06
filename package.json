@@ -1,7 +1,7 @@
 {
   "name": "@en32/logger",
   "version": "1.0.0",
-  "description": "A simple debug logger.",
+  "description": "A simple file logger.",
   "main": "index.js",
   "module": "index.ts",
   "type": "module",
@@ -10,7 +10,6 @@
       "types": "./types.ts",
       "import": "./dist/logger.js"
     },
-    "./types": "./types.ts",
     "./package.json": "./package.json"
   },
   "scripts": {
@@ -28,6 +27,10 @@
   ],
   "author": "Enix Ardiansyah",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enix1032/logger.git"
+  },
   "devDependencies": {
     "typescript": "^5.5.3",
     "@en32/logger": "file:./../logger"
