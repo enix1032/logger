@@ -1,0 +1,35 @@
+{
+  "name": "@en32/logger",
+  "version": "1.0.0",
+  "description": "A simple debug logger.",
+  "main": "index.js",
+  "module": "index.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./types.ts",
+      "import": "./dist/logger.js"
+    },
+    "./types": "./types.ts",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build:node": "bun build ./src/logger.ts --target=node --outfile=./dist/logger.js",
+    "build:node:watch": "bun build ./src/logger.ts --target=node --outfile=./dist/logger.js --watch",
+    "build:node:min": "bun build ./src/logger.ts --target=node --outfile=./dist/logger.js --minify",
+    "serve:example": "bun run --hot ./examples/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "debug",
+    "logger"
+  ],
+  "author": "Enix Ardiansyah",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.3",
+    "@en32/logger": "file:./../logger"
+  }
+}
